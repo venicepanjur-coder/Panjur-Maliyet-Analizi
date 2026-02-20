@@ -1,0 +1,5 @@
+{
+  "name": "Panjur Maliyet Hesaplayıcı",
+  "description": "Tedarikçi teklif arşivlerini kullanarak 55lik ve 77lik panjurlar için Somfy ve Mosel motor seçeneklerine göre m2 bazlı maliyet hesaplayıcı.",
+  "requestFramePermissions": []
+}
